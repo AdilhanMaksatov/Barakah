@@ -1,0 +1,15 @@
+{
+  "expo": {
+    "name": "Barakah",
+    "slug": "barakah",
+    "version": "0.1.0",
+    "orientation": "default",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "Barakah использует геопозицию для расчёта времени намазов и направления Киблы."
+      }
+    }
+  }
+}

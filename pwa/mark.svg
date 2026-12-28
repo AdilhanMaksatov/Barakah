@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+ <defs>
+  <linearGradient id="bg" x2="0.8" y2="1"><stop stop-color="#126b62"/><stop offset="1" stop-color="#072d36"/></linearGradient>
+  <linearGradient id="moon" x2=".25" y2="1"><stop stop-color="#fffbe6"/><stop offset="1" stop-color="#edc483"/></linearGradient>
+ </defs>
+ <rect width="512" height="512" fill="url(#bg)"/>
+ <g stroke-width="16" stroke-linecap="round" fill="none">
+  <path stroke="#9fe2cf" d="M96 239A161 161 0 0 1 215 100"/>
+  <path stroke="#f4ca84" d="M252 95A161 161 0 0 1 414 225"/>
+  <path stroke="#76b9d3" d="M416 265A161 161 0 0 1 285 415"/>
+  <path stroke="#57aea6" d="M247 417A161 161 0 0 1 96 279"/>
+ </g>
+ <circle cx="96" cy="259" r="13" fill="#fff5d3"/>
+ <path fill="url(#moon)" d="M243 152A105 105 0 1 0 357 294A89 89 0 0 1 243 152"/>
+ <path fill="#fff4cb" d="M311 156Q315 203 356 207Q315 212 311 257Q306 212 266 207Q306 203 311 156"/>
+</svg>
